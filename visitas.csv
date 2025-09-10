@@ -1,0 +1,11 @@
+id_visita,fecha,nombre_paciente,edad,genero,nombre_doctor,especialidad,departamento,motivo_consulta,costo,duracion_minutos
+1,2025-09-01,Juan Pérez,30,M,Dr. López,Cardiología,Cardiología,Chequeo general,500,40
+2,2025-09-02,Ana Gómez,25,F,Dra. Martínez,Pediatría,Pediatría,Gripe,300,20
+3,2025-09-02,Carlos Ruiz,45,M,Dr. López,Cardiología,Cardiología,Dolor en el pecho,800,60
+4,2025-09-03,María López,32,F,Dr. García,Neurología,Neurología,Migraña,700,50
+5,2025-09-04,Pedro Sánchez,28,M,Dra. Martínez,Pediatría,Pediatría,Revisión general,300,25
+6,2025-09-05,Lucía Torres,40,F,Dr. Fernández,Ortopedia,Ortopedia,Fractura de pierna,1200,90
+7,2025-09-05,José Ramírez,55,M,Dr. García,Neurología,Neurología,Chequeo post-operatorio,900,45
+8,2025-09-06,Laura Méndez,20,F,Dr. Fernández,Ortopedia,Ortopedia,Esguince de tobillo,600,35
+9,2025-09-06,Carmen Rodríguez,65,F,Dr. López,Cardiología,Cardiología,Arritmia,1100,70
+10,2025-09-07,Diego Herrera,50,M,Dra. Martínez,Pediatría,Pediatría,Chequeo por diabetes,400,30
